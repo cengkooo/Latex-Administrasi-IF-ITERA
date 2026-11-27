@@ -1,0 +1,11 @@
+# LaTeX build artifacts & compiled PDFs (administrasi-ta)
+
+forms/**/*.pdf
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.xdv

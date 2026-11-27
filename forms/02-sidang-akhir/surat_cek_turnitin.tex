@@ -1,0 +1,36 @@
+\documentclass[11pt,a4paper]{article}
+\input{../../metadata}
+\usepackage{../../style/itera_admin}
+
+\begin{document}
+\kopitera{../../style/assets/itera_logo.png}
+\formtitle{Surat Keterangan Cek Turnitin Tugas Akhir Mahasiswa}
+
+Sehubungan dengan Surat Edaran UPT Perpustakaan No. B/273/IT9.E3/TA.01.04/2021 mengenai persyaratan mendapatkan surat bebas perpustakaan \theinstitut, yang bertanda tangan di bawah ini:
+
+\noindent
+\begin{tabularx}{\textwidth}{@{}p{3.5cm} c X@{}}
+  Nama & : & \namadosbinga \\
+  NIP / NRK & : & \nipdosbinga \\
+  Jabatan & : & Dosen Pembimbing Utama Program Studi \theprodi \\
+\end{tabularx}
+
+\vspace{8pt}
+Menerangkan bahwa mahasiswa telah diuji kemiripan naskah Tugas Akhirnya (TA) melalui fasilitas perangkat lunak \textit{Turnitin} akun Program Studi \theprodi{} pada tanggal \tanggalpengajuan:
+
+\vspace{6pt}
+\noindent
+\begin{tabularx}{\textwidth}{|c|p{3.2cm}|X|p{3.4cm}|p{2.2cm}|}
+  \hline
+  \textbf{No} & \textbf{Nama / NIM} & \textbf{Judul TA} & \textbf{Pembimbing Utama} & \textbf{Persentase} \\
+  \hline
+  1 & \theauthor\newline (\theauthornim) & \thetitle & \namadosbinga & \persentaseturnitin \\
+  \hline
+\end{tabularx}
+
+\vspace{10pt}
+Demikian surat keterangan ini dibuat dengan sebenarnya untuk dipergunakan sebagaimana mestinya.
+
+\blokttdsatu{\thelokasi}{\tanggalpengajuan}{Dosen Pembimbing Utama,}{\namadosbinga\newline NIP/NRK. \nipdosbinga}
+
+\end{document}

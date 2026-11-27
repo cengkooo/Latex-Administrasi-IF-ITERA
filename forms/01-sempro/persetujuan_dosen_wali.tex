@@ -1,0 +1,39 @@
+\documentclass[11pt,a4paper]{article}
+\input{../../metadata}
+\usepackage{../../style/itera_admin}
+
+\begin{document}
+\kopitera{../../style/assets/itera_logo.png}
+\formtitle{Surat Pernyataan Persetujuan Dosen Wali}
+
+Yang menyatakan di bawah ini,
+
+\noindent
+\begin{tabularx}{\textwidth}{@{}p{4.0cm} c X@{}}
+  Nama Mahasiswa & : & \theauthor \\
+  NIM & : & \theauthornim \\
+  Program Studi & : & \theprodi \\
+  Judul Tugas Akhir & : & \thetitle \\
+\end{tabularx}
+
+\vspace{8pt}
+Menyetujui bahwa,
+
+\noindent
+\begin{tabularx}{\textwidth}{@{}p{4.0cm} c X@{}}
+  Dosen Wali & : & \namadosenwali \\
+  NIP / NRK & : & \nipdosenwali \\
+\end{tabularx}
+
+\vspace{8pt}
+Telah menyelesaikan sejumlah \textbf{\thesks} SKS (IPK: \textbf{\theipk}) dan tidak ada mata kuliah wajib yang mengulang atau belum diselesaikan. Mahasiswa telah menyelesaikan bimbingan dengan dosen pembimbing pada tanggal \tanggalsidang. Mahasiswa telah disetujui untuk mengikuti Seminar Proposal / Sidang Akhir.
+
+\begin{flushright}
+  \thelokasi, \tanggalpengajuan
+\end{flushright}
+
+\blokttddua
+  {Mengetahui,}{Dosen Wali}{\namadosenwali\newline NIP/NRK. \nipdosenwali}
+  {Menyatakan,}{Mahasiswa}{\theauthor\newline NIM. \theauthornim}
+
+\end{document}

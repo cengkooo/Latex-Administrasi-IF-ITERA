@@ -1,0 +1,42 @@
+\documentclass[11pt,a4paper]{article}
+\input{../../metadata}
+\usepackage{../../style/itera_admin}
+
+\begin{document}
+\kopitera{../../style/assets/itera_logo.png}
+
+\begin{flushright}
+  \thelokasi, \tanggalpengajuan
+\end{flushright}
+
+\noindent
+Kepada Yth.\\
+\namakoorta\\
+di -- \theinstitut
+
+\vspace{8pt}
+Dengan hormat,\\
+Saya yang bertanda tangan di bawah ini mahasiswa Program Studi \theprodi, mengajukan permohonan untuk melaksanakan \textbf{Seminar Proposal} Tugas Akhir dengan rincian sebagai berikut:
+
+\vspace{6pt}
+\noindent
+\begin{tabularx}{\textwidth}{@{}p{4.8cm} c X@{}}
+  Nama & : & \theauthor \\
+  NIM & : & \theauthornim \\
+  Judul Proposal Tugas Akhir & : & \thetitle \\
+  Pembimbing Tugas Akhir I & : & \namadosbinga \\
+  Pembimbing Tugas Akhir II & : & \namadosbingb \\
+\end{tabularx}
+
+\vspace{10pt}
+Demikian permohonan ini saya sampaikan. Atas perhatian dan persetujuan Bapak/Ibu, saya ucapkan terima kasih.
+
+\begin{flushright}
+  \thelokasi, \tanggalpengajuan
+\end{flushright}
+
+\blokttddua
+  {Mengetahui,}{Pembimbing Utama}{\namadosbinga\newline NIP/NRK. \nipdosbinga}
+  {Menyatakan,}{Mahasiswa}{\theauthor\newline NIM. \theauthornim}
+
+\end{document}

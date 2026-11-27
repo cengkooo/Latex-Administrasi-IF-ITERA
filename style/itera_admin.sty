@@ -1,0 +1,91 @@
+% ============================================================================
+%  itera_admin.sty -- Styling Resmi Dokumen Administrasi TA IF ITERA
+%  Kompilasi wajib dengan XeLaTeX dari root administrasi-ta/ atau subfolder
+% ============================================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{itera_admin}[2026/11/27 v1.0 IF ITERA Admin Forms Style]
+
+\RequirePackage[a4paper, top=2.0cm, bottom=2.0cm, left=2.5cm, right=2.0cm]{geometry}
+\RequirePackage{fontspec}
+\RequirePackage[indonesian]{babel}
+\RequirePackage{graphicx}
+\RequirePackage{array}
+\RequirePackage{tabularx}
+\RequirePackage{longtable}
+\RequirePackage{booktabs}
+\RequirePackage{enumitem}
+\RequirePackage{amssymb}
+\RequirePackage{xcolor}
+\RequirePackage{fancyhdr}
+
+% Font Times New Roman dengan fallback TeX Gyre Termes
+\IfFontExistsTF{Times New Roman}{
+  \setmainfont{Times New Roman}
+}{
+  \setmainfont{TeX Gyre Termes}
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\linespread{1.15}
+\pagestyle{plain}
+
+% Checkbox helper
+\newcommand{\uncheckedbox}{$\square$}
+\newcommand{\checkedbox}{$\boxtimes$}
+
+% Kop Surat Resmi ITERA (Sesuai Kop Surat FTI ITERA)
+\definecolor{kopgray}{HTML}{666666}
+\newcommand{\kopitera}[1]{%
+  \noindent
+  {\color{kopgray}%
+  \renewcommand\tabularxcolumn[1]{m{##1}}%
+  \begin{tabularx}{\textwidth}{@{}m{2.5cm} X@{}}
+    \centering\includegraphics[width=2.3cm]{#1} &
+    \centering
+    {\fontsize{10.5}{12.5}\selectfont KEMENTERIAN PENDIDIKAN TINGGI, SAINS, DAN TEKNOLOGI}\\[2pt]
+    {\fontsize{15}{17}\selectfont\bfseries INSTITUT TEKNOLOGI SUMATERA}\\[2pt]
+    {\fontsize{11.5}{13.5}\selectfont\bfseries \MakeUppercase{\thefakultas}}\\[3pt]
+    {\fontsize{9.5}{11.5}\selectfont Jalan Terusan Ryacudu Way Hui, Kecamatan Jati Agung, Lampung Selatan 35365}\\[1pt]
+    {\fontsize{9.5}{11.5}\selectfont Telepon: (0721) 8030188 Website: fti.itera.ac.id, Email: fti@itera.ac.id}
+  \end{tabularx}%
+  \vspace{4pt}%
+  \hrule height 1.0pt%
+  }%
+  \vspace{14pt}
+}
+
+% Judul Formulir
+\newcommand{\formtitle}[2][]{%
+  \begin{center}
+    {\fontsize{12}{14}\selectfont\bfseries \MakeUppercase{#2}}
+    \if\relax\detokenize{#1}\relax\else
+      \\[2pt]{\fontsize{10.5}{12}\selectfont\bfseries #1}
+    \fi
+  \end{center}
+  \vspace{8pt}
+}
+
+% Blok Tanda Tangan 2 Kolom (Kiri: Dosen/Pejabat, Kanan: Mahasiswa)
+\newcommand{\blokttddua}[6]{%
+  \vspace{10pt}
+  \noindent
+  \begin{tabularx}{\textwidth}{@{}X X@{}}
+    #1 & #4 \\[2pt]
+    #2 & #5 \\[46pt]
+    \textbf{(#3)} & \textbf{(#6)}
+  \end{tabularx}
+}
+
+% Blok Tanda Tangan 1 Kolom Kanan
+\newcommand{\blokttdsatu}[4]{%
+  \vspace{10pt}
+  \begin{flushright}
+    \begin{minipage}{7.5cm}
+      \raggedright
+      #1, #2\\[2pt]
+      #3\\[46pt]
+      \textbf{(#4)}
+    \end{minipage}
+  \end{flushright}
+}
